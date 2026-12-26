@@ -1,6 +1,6 @@
 # RM Agent local models
 
-Files for the built-in local model of Real Memory AI Agent (VS Code, command line and browser extension). The agent downloads what it needs from the [v1 release](../../releases/tag/v1), checks each file, and runs the model on your own computer. No account, Ollama, Python or Docker is needed, and nothing you type leaves your computer.
+Files for the built-in local model of Real Memory AI Agent (VS Code, command line and browser extension). The agent downloads what it needs from the [v1.0.0 release](../../releases/tag/v1.0.0), checks each file, and runs the model on your own computer. No account, Ollama, Python or Docker is needed, and nothing you type leaves your computer.
 
 You normally do not download anything here by hand: choose **Built-in local model** as the provider, or run `rmai local-model use`.
 
